@@ -1,0 +1,6 @@
+{
+  "name": "Sonora",
+  "description": "iPhone 17 Pro Max style Liquid Glass music player with Dynamic Island integration, spring animations, and spatial playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
